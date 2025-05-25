@@ -8,8 +8,7 @@
 - 🎓 I'm currently a **B.Tech 2nd-year student at BVRIT**
 - 🌱 Learning **DSA in C++** and improving my **English & presentation skills**
 - 💻 Participated in hackathons like **Smart India Hackathon** & **HackHerVerse**
-- 🧠 Working on projects in **Crowdtesting, Career Guidance & City Management**
-- ✨ I love **dance**, prefer being alone, and always seek **motivation**
+- 🧠 Working on projects in **Crowdtesting, Career Guidance**
 
 ---
 
