@@ -5,7 +5,7 @@
 
 ### 🚀 About Me
 
-- 🎓 I'm currently a **B.Tech 2nd-year student at BVRIT**
+- 🎓 I'm currently a **B.Tech 3rd year student at BVRIT**
 - 🌱 Learning **DSA in C++** and improving my **English & presentation skills**
 - 💻 Participated in hackathons like **Smart India Hackathon** & **HackHerVerse**
 - 🧠 Working on projects in **Crowdtesting, Career Guidance**
