@@ -1,179 +1,240 @@
 
-<!-- ===================================================== -->
-<!--              NITHYA SREE - GITHUB PROFILE              -->
-<!-- ===================================================== -->
-
 <div align="center">
 
-# Hi, I'm Nithya Sree
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:7C3AED&height=220&section=header&text=NITHYA%20SREE&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=BUILDING%20IDEAS%20INTO%20REALITY&descAlignY=58&descSize=15" width="100%"/>
 
-### Computer Science Undergraduate | Software Engineer | AI/ML Enthusiast
+<h2>Hey there, I'm Nithya Sree</h2>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=9B8CFF&center=true&vCenter=true&width=650&lines=Java+%7C+Data+Structures+%26+Algorithms;Full+Stack+Web+Development;Machine+Learning+%26+AI;Building+Solutions+That+Matter" alt="Typing SVG" />
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=550&lines=Software+Engineer+in+the+Making;Java+%26+DSA+Enthusiast;Full+Stack+Developer;AI%2FML+Explorer" />
+</p>
 
-<br/>
-
-<a href="mailto:23211A05D5@bvrit.ac.in">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-purple?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/nithya2709">
-  <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
-</a>
+<p>
+  <a href="mailto:23211A05D5@bvrit.ac.in">
+    <img src="https://img.shields.io/badge/EMAIL-Contact_Me-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/nithya2709">
+    <img src="https://img.shields.io/badge/GITHUB-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 </div>
 
 ---
 
-## About Me
+<div align="center">
 
-I'm a Computer Science undergraduate at **B V Raju Institute of Technology**, passionate about software engineering, full-stack development, problem-solving and Artificial Intelligence.
+### ✦ A LITTLE ABOUT ME
 
-- Currently strengthening my skills in **Java, DSA and Software Development**.
-- Interested in building scalable web applications and AI-powered solutions.
-- Solved **250+ Data Structures and Algorithms problems** on LeetCode using Java.
-- Research Intern at **NIT Arunachal Pradesh**.
-- Published research work at **IEEE CISCON 2025**.
-- Always learning, building and improving.
+</div>
 
----
+I'm a Computer Science undergraduate who enjoys turning complex problems into practical solutions.
 
-## Education
+I work across software development, algorithmic problem-solving and AI-powered applications. I believe in learning by building, experimenting and improving every day.
 
-**B.Tech – Computer Science and Engineering**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-B V Raju Institute of Technology | 2023 – 2027
+**CURRENTLY EXPLORING**
 
-**CPI: 9.32 / 10**
+- Java & Data Structures
+- Full Stack Development
+- Machine Learning
+- Software Engineering
 
----
+</td>
+<td width="50%" valign="top">
 
-## Technical Skills
+**A FEW HIGHLIGHTS**
 
-### Programming Languages
+- 250+ LeetCode problems
+- 9.32 CPI at BVRIT
+- IEEE CISCON 2025 publication
+- Research Intern at NIT Arunachal Pradesh
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,javascript" />
-</p>
-
-### Web Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,flask" />
-</p>
-
-### Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,firebase" />
-</p>
-
-### Computer Science Fundamentals
-
-- Data Structures and Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Computer Networks
-- SQL
-- REST APIs
+</td>
+</tr>
+</table>
 
 ---
 
-## Experience
+<div align="center">
 
-### Research Intern | NIT Arunachal Pradesh
-**November 2025 – January 2026**
+### ✦ MY TECH UNIVERSE
 
-- Developed a machine learning-based space debris monitoring system using satellite TLE data.
-- Worked on predicting orbital trajectories and estimating collision risk.
-- Designed predictive analytics and real-time visualization dashboards for debris tracking.
+*Tools I use to turn ideas into working solutions.*
 
----
+<br/>
 
-## Featured Projects
+**LANGUAGES**
 
-### 1. AI-Powered Crowd Analysis System
+<img src="https://skillicons.dev/icons?i=java,python,javascript,sql&theme=dark" />
 
-**Tech Stack:** Python | Flask | YOLOv4-tiny | Deep SORT
+<br/><br/>
 
-- Developed a real-time AI crowd monitoring system.
-- Implemented multi-object detection and tracking.
-- Built a web dashboard for crowd analytics and anomaly detection.
-- Integrated social distancing monitoring and automated reporting.
+**DEVELOPMENT**
 
-### 2. Gen AI Powered CrowdTesting Platform
+<img src="https://skillicons.dev/icons?i=react,html,css,flask&theme=dark" />
 
-**Tech Stack:** React.js | JavaScript | Firebase
+<br/><br/>
 
-- Built a crowdsourced software bug reporting platform.
-- Implemented secure Firebase authentication.
-- Reduced software testing time by approximately 40% through distributed crowd-based testing.
+**TOOLS & PLATFORMS**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,firebase&theme=dark" />
+
+</div>
 
 ---
 
-## Research Publication
+<div align="center">
+
+### ✦ THINGS I'VE BUILT
+
+*Some problems I've explored and solutions I've engineered.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">01. AI CROWD ANALYSIS</h3>
+
+<div align="center">
+<img src="https://img.shields.io/badge/AI-Computer_Vision-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/REAL--TIME-Analytics-0891B2?style=flat-square"/>
+</div>
+
+A real-time crowd monitoring system designed to detect, track and analyze people.
+
+**Highlights**
+- YOLOv4-tiny object detection
+- Deep SORT multi-object tracking
+- Crowd anomaly detection
+- Social distancing monitoring
+- Automated reporting dashboard
+
+**Stack:** Python · Flask · YOLOv4-tiny · Deep SORT
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">02. GENAI CROWDTESTING</h3>
+
+<div align="center">
+<img src="https://img.shields.io/badge/GENAI-Software_Quality-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/WEB-Development-0891B2?style=flat-square"/>
+</div>
+
+A crowdsourced bug reporting platform designed to improve software testing workflows.
+
+**Highlights**
+- Secure Firebase authentication
+- Distributed bug reporting
+- Crowdsourced testing workflow
+- Approximately 40% reduction in testing time
+
+**Stack:** React · JavaScript · Firebase
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+### ✦ RESEARCH & PUBLICATIONS
 
 **Enhancing Software Quality with Gen AI Powered Crowdtesting**
 
-- Published in: Proceedings of CISCON 2025, Manipal, India.
-- Publisher: IEEE.
-- Publication Date: August 2025.
+IEEE · CISCON 2025 · Manipal, India
 
-[Read IEEE Publication](https://doi.org/10.1109/CISCON66933.2025.11337867)
+<a href="https://doi.org/10.1109/CISCON66933.2025.11337867">
+<img src="https://img.shields.io/badge/IEEE-Read_Publication-00629B?style=for-the-badge&logo=ieee&logoColor=white"/>
+</a>
 
----
+<br/><br/>
 
-## Achievements
+**RESEARCH EXPERIENCE**
 
-- Solved **250+ LeetCode problems** using Java.
-- Laptop Scholarship Recipient – Birlasoft & Smile Foundation (2026).
-- Scored **71% (Grade A+, Excellent)** in National Competence & Employability Test (NCET), 2026.
+NIT Arunachal Pradesh | November 2025 – January 2026
 
----
+Machine learning-based space debris monitoring using satellite TLE data, orbital trajectory prediction and collision risk estimation.
 
-## Certifications
-
-- Salesforce Certified Agentforce Specialist
-- Oracle Java Foundations
-- Oracle Java Fundamentals
-- Infosys SpringBoard – Python
-- NPTEL – Data Structures using Java
-- Innomatics – Full Stack Development
-- AFE Bootcamp – Python and AI
+</div>
 
 ---
-
-## GitHub Statistics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nithya2709&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+### ✦ BEYOND THE CODE
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nithya2709&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://img.shields.io/badge/250%2B-LeetCode_Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/9.32-CPI-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/IEEE-Author-00629B?style=for-the-badge"/>
+
+<br/><br/>
+
+**CERTIFICATIONS & RECOGNITION**
+
+Salesforce Agentforce Specialist · Oracle Java Foundations · Oracle Java Fundamentals
+
+NPTEL Data Structures using Java · Infosys SpringBoard Python
+
+Innomatics Full Stack Development · AFE Python & AI Bootcamp
+
+Birlasoft & Smile Foundation Laptop Scholarship Recipient
+
+National Competence & Employability Test – 71%, Grade A+
+
+</div>
+
+---
+
+<div align="center">
+
+### ✦ MY GITHUB ACTIVITY
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nithya2709&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nithya2709&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=nithya2709&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nithya2709&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### ✦ LET'S CONNECT
+
+*Always open to learning, collaborating and building something meaningful.*
+
+<a href="mailto:23211A05D5@bvrit.ac.in">
+<img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/nithya2709">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=nithya2709&style=flat-square&color=7C3AED&label=PROFILE+VISITORS"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=nithya2709&theme=tokyonight&hide_border=true" />
+**Thanks for stopping by!**
 
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nithya2709&theme=tokyo-night&hide_border=true" width="100%"/>
-
-</div>
-
----
-
-<div align="center">
-
-### Let's Connect and Build Something Meaningful!
-
-**Thanks for visiting my profile!**
-
-<img src="https://komarev.com/ghpvc/?username=nithya2709&label=Profile%20Views&color=8A2BE2&style=flat" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:312E81,100:0F172A&height=110&section=footer"/>
 
 </div>
