@@ -6,17 +6,21 @@
 <h2>Hey there, I'm Nithya Sree</h2>
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=550&lines=Software+Engineer+in+the+Making;Java+%26+DSA+Enthusiast;Full+Stack+Developer;AI%2FML+Explorer" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=550&lines=Software+Engineer+in+the+Making;Java+%26+DSA+Enthusiast;Full+Stack+Developer;AI%2FML+Explorer" />
 </p>
 
 <p>
-  <a href="mailto:23211A05D5@bvrit.ac.in">
-    <img src="https://img.shields.io/badge/EMAIL-Contact_Me-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/nithya2709">
-    <img src="https://img.shields.io/badge/GITHUB-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+<a href="mailto:23211A05D5@bvrit.ac.in">
+<img src="https://img.shields.io/badge/EMAIL-Contact_Me-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/nithya2709">
+<img src="https://img.shields.io/badge/GITHUB-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 </p>
+
+<img src="https://img.shields.io/badge/350%2B-LeetCode_Problems-FFA116?style=flat-square&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/IEEE-Research_Author-00629B?style=flat-square&logo=ieee&logoColor=white"/>
+<img src="https://img.shields.io/badge/CPI-9.32%2F10-7C3AED?style=flat-square"/>
 
 </div>
 
@@ -24,7 +28,7 @@
 
 <div align="center">
 
-### ✦ A LITTLE ABOUT ME
+## ✦ A LITTLE ABOUT ME
 
 </div>
 
@@ -36,7 +40,7 @@ I work across software development, algorithmic problem-solving and AI-powered a
 <tr>
 <td width="50%" valign="top">
 
-**CURRENTLY EXPLORING**
+### CURRENTLY EXPLORING
 
 - Java & Data Structures
 - Full Stack Development
@@ -46,9 +50,9 @@ I work across software development, algorithmic problem-solving and AI-powered a
 </td>
 <td width="50%" valign="top">
 
-**A FEW HIGHLIGHTS**
+### A FEW HIGHLIGHTS
 
-- 250+ LeetCode problems
+- 350+ LeetCode problems
 - 9.32 CPI at BVRIT
 - IEEE CISCON 2025 publication
 - Research Intern at NIT Arunachal Pradesh
@@ -61,35 +65,39 @@ I work across software development, algorithmic problem-solving and AI-powered a
 
 <div align="center">
 
-### ✦ MY TECH UNIVERSE
+## ✦ MY TECH UNIVERSE
 
 *Tools I use to turn ideas into working solutions.*
 
 <br/>
 
-**LANGUAGES**
+### PROGRAMMING LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=java,python,javascript,sql&theme=dark" />
-
-<br/><br/>
-
-**DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=react,html,css,flask&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,python,javascript&theme=dark" />
 
 <br/><br/>
 
-**TOOLS & PLATFORMS**
+### WEB DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=react,html,css&theme=dark" />
+
+<br/><br/>
+
+### TOOLS & PLATFORMS
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,firebase&theme=dark" />
 
 </div>
 
+### CORE COMPUTER SCIENCE
+
+`Data Structures & Algorithms` · `OOP` · `DBMS` · `Computer Networks` · `SQL` · `REST APIs`
+
 ---
 
 <div align="center">
 
-### ✦ THINGS I'VE BUILT
+## ✦ THINGS I'VE BUILT
 
 *Some problems I've explored and solutions I've engineered.*
 
@@ -109,6 +117,7 @@ I work across software development, algorithmic problem-solving and AI-powered a
 A real-time crowd monitoring system designed to detect, track and analyze people.
 
 **Highlights**
+
 - YOLOv4-tiny object detection
 - Deep SORT multi-object tracking
 - Crowd anomaly detection
@@ -130,6 +139,7 @@ A real-time crowd monitoring system designed to detect, track and analyze people
 A crowdsourced bug reporting platform designed to improve software testing workflows.
 
 **Highlights**
+
 - Secure Firebase authentication
 - Distributed bug reporting
 - Crowdsourced testing workflow
@@ -145,9 +155,9 @@ A crowdsourced bug reporting platform designed to improve software testing workf
 
 <div align="center">
 
-### ✦ RESEARCH & PUBLICATIONS
+## ✦ RESEARCH & PUBLICATIONS
 
-**Enhancing Software Quality with Gen AI Powered Crowdtesting**
+### Enhancing Software Quality with Gen AI Powered Crowdtesting
 
 IEEE · CISCON 2025 · Manipal, India
 
@@ -157,9 +167,11 @@ IEEE · CISCON 2025 · Manipal, India
 
 <br/><br/>
 
-**RESEARCH EXPERIENCE**
+### RESEARCH EXPERIENCE
 
-NIT Arunachal Pradesh | November 2025 – January 2026
+**NIT Arunachal Pradesh**
+
+November 2025 – January 2026
 
 Machine learning-based space debris monitoring using satellite TLE data, orbital trajectory prediction and collision risk estimation.
 
@@ -169,25 +181,31 @@ Machine learning-based space debris monitoring using satellite TLE data, orbital
 
 <div align="center">
 
-### ✦ BEYOND THE CODE
+## ✦ BEYOND THE CODE
 
-<img src="https://img.shields.io/badge/250%2B-LeetCode_Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/350%2B-LeetCode_Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 <img src="https://img.shields.io/badge/9.32-CPI-7C3AED?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/IEEE-Author-00629B?style=for-the-badge"/>
 
 <br/><br/>
 
-**CERTIFICATIONS & RECOGNITION**
+### CERTIFICATIONS & RECOGNITION
 
-Salesforce Agentforce Specialist · Oracle Java Foundations · Oracle Java Fundamentals
+Salesforce Certified Agentforce Specialist
 
-NPTEL Data Structures using Java · Infosys SpringBoard Python
+Oracle Java Foundations · Oracle Java Fundamentals
 
-Innomatics Full Stack Development · AFE Python & AI Bootcamp
+NPTEL Data Structures using Java
 
-Birlasoft & Smile Foundation Laptop Scholarship Recipient
+Infosys SpringBoard Python
 
-National Competence & Employability Test – 71%, Grade A+
+Innomatics Full Stack Development
+
+AFE Bootcamp Python & AI
+
+**Birlasoft & Smile Foundation Laptop Scholarship Recipient**
+
+**National Competence & Employability Test – 71%, Grade A+**
 
 </div>
 
@@ -195,7 +213,7 @@ National Competence & Employability Test – 71%, Grade A+
 
 <div align="center">
 
-### ✦ MY GITHUB ACTIVITY
+## ✦ MY GITHUB ACTIVITY
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=nithya2709&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
@@ -215,7 +233,7 @@ National Competence & Employability Test – 71%, Grade A+
 
 <div align="center">
 
-### ✦ LET'S CONNECT
+## ✦ LET'S CONNECT
 
 *Always open to learning, collaborating and building something meaningful.*
 
